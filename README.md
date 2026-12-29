@@ -4,7 +4,7 @@
   <img src="assets/logo-black-transparent.png" alt="RA.Aid - Develop software autonomously." style="margin-bottom: 20px;">
 </picture>
 
-[![Python Versions](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org)
+[![Python Versions](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 [![Status](https://img.shields.io/badge/status-Beta-yellow)]()
 
@@ -104,7 +104,7 @@ What sets RA.Aid apart is its ability to handle complex programming tasks that e
 ## Installation
 
 ### Windows Installation
-1. Install Python 3.8 or higher from [python.org](https://www.python.org/downloads/)
+1. Install Python 3.10 or higher from [python.org](https://www.python.org/downloads/)
 2. Install required system dependencies:
    ```powershell
    # Install Chocolatey if not already installed (run in admin PowerShell)
